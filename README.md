@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="Libraria · Follow a book from the catalog to checkout.">
+
+[Shop](app1/) · [Pages](SiteInfo/) · [Templates](templates/)
+
 # Libraria · Django bookshop
 
 Browse books, manage a cart and place orders. The [shop application](app1/) handles products and orders, [SiteInfo](SiteInfo/) handles contact pages, and [ecom](ecom/) contains the Django configuration.
